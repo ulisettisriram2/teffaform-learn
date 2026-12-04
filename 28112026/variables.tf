@@ -22,3 +22,10 @@ variable "to_port" {
   default = 0
 }
 
+variable "zone_id" {
+  default = "Z0126274QL6FM81U4SXX"
+}
+
+variable "domain_name" {
+  default = "thorams.store"
+}
